@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NagarPulse — Official Brand Kit (CityFix Buildathon)</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      body {
+        font-family: 'Inter', system-ui, sans-serif;
+        color: #0f172a;
+        background: #f8fafc;
+        margin: 0;
+        padding: 2rem;
+        line-height: 1.6;
+      }
+      .page {
+        max-width: 960px;
+        margin: 0 auto;
+        background: #fff;
+        border: 1px solid #e2e8f0;
+        border-radius: 18px;
+        padding: 2.5rem;
+      }
+      h1, h2, h3 {
+        font-family: 'Space Grotesk', system-ui, sans-serif;
+        margin-top: 0;
+      }
+      .header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        border-bottom: 2px solid #e2e8f0;
+        padding-bottom: 1.5rem;
+        margin-bottom: 2rem;
+        gap: 1rem;
+        flex-wrap: wrap;
+      }
+      .brand {
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+      }
+      .print-btn {
+        background: #0d9488;
+        color: #fff;
+        border: none;
+        padding: 0.65rem 1.1rem;
+        border-radius: 8px;
+        font-weight: 600;
+        cursor: pointer;
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+        gap: 1rem;
+        margin: 1rem 0 2rem;
+      }
+      .swatch {
+        border: 1px solid #e2e8f0;
+        border-radius: 12px;
+        overflow: hidden;
+      }
+      .swatch-color {
+        height: 76px;
+      }
+      .swatch-info {
+        padding: 0.75rem;
+        font-size: 0.85rem;
+      }
+      .two-col {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 1.5rem;
+      }
+      .box {
+        background: #f8fafc;
+        border: 1px solid #e2e8f0;
+        border-radius: 12px;
+        padding: 1.25rem;
+      }
+      @media print {
+        body { background: #fff; padding: 0; }
+        .page { border: none; padding: 0; }
+        .print-btn { display: none; }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="page">
+      <div class="header">
+        <div class="brand">
+          <svg width="64" height="64" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="40" height="40" rx="11" fill="#0F172A" />
+            <path d="M8 23H13.5L16.5 14L20.5 27L24 18.5L26.5 23H32" stroke="#14B8A6" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+            <circle cx="31" cy="11" r="3.2" fill="#F59E0B" />
+          </svg>
+          <div>
+            <h1>NagarPulse</h1>
+            <p style="margin: 0; color: #475569;">Brand Kit &amp; Visual Identity · TuteDude Buildathon (CityFix)</p>
+          </div>
+        </div>
+        <button class="print-btn" onclick="window.print()">Save / Print as PDF</button>
+      </div>
+
+      <h2>1. Brand Positioning</h2>
+      <p>
+        <strong>Tagline:</strong> <em>"Your City's Civic Nerve Center — Beyond Issue Reporting."</em><br />
+        <strong>Brand Voice:</strong> Constructive, transparent, action-oriented, community-first. Designed as an
+        independent civic-tech product (contains zero official government logos or state impersonation).
+      </p>
+
+      <h2>2. Logo &amp; Symbolism</h2>
+      <div class="two-col" style="margin-bottom: 2rem;">
+        <div class="box">
+          <h3>Primary Mark (Dark Tile)</h3>
+          <p style="font-size: 0.9rem; color: #475569;">
+            The teal ECG pulse line signifies a living, responsive city; the amber dot represents active
+            citizen beacons and verified alerts. Minimum clear space: 1x icon padding on all sides.
+          </p>
+        </div>
+        <div class="box">
+          <h3>Wordmark Rules</h3>
+          <p style="font-size: 0.9rem; color: #475569;">
+            Always set <strong>NagarPulse</strong> in <strong>Space Grotesk Bold</strong>, tight tracking (-0.02em).
+            Never stretch, recolor with unapproved neon gradients, or pair with government crests.
+          </p>
+        </div>
+      </div>
+
+      <h2>3. Color Palette</h2>
+      <div class="grid">
+        <div class="swatch">
+          <div class="swatch-color" style="background: #0F172A;"></div>
+          <div class="swatch-info"><strong>Civic Navy</strong><br /><code>#0F172A</code><br />Headers &amp; primary ink</div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-color" style="background: #0D9488;"></div>
+          <div class="swatch-info"><strong>Pulse Teal</strong><br /><code>#0D9488</code><br />Primary CTAs &amp; progress</div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-color" style="background: #F59E0B;"></div>
+          <div class="swatch-info"><strong>Signal Amber</strong><br /><code>#F59E0B</code><br />Alerts, rewards, ranks</div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-color" style="background: #059669;"></div>
+          <div class="swatch-info"><strong>Verify Emerald</strong><br /><code>#059669</code><br />Resolved &amp; verified fixes</div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-color" style="background: #F6F8FB; border-bottom: 1px solid #e2e8f0;"></div>
+          <div class="swatch-info"><strong>Canvas Slate</strong><br /><code>#F6F8FB</code><br />Accessible light surface</div>
+        </div>
+      </div>
+
+      <h2>4. Typography</h2>
+      <div class="two-col">
+        <div class="box">
+          <h3 style="font-size: 1.4rem;">Space Grotesk (600, 700)</h3>
+          <p style="margin: 0; color: #475569;">Used for Hero titles, KPI numbers, ward codes, and section headers.</p>
+        </div>
+        <div class="box">
+          <h3 style="font-family: 'Inter', sans-serif;">Inter (400, 500, 600, 700)</h3>
+          <p style="margin: 0; color: #475569;">Used for dense tables, accessible form labels, and mobile body copy.</p>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>
